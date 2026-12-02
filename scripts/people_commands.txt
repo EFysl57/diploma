@@ -1,0 +1,31 @@
+
+Person_Electrician Idle 5.0
+Person_Electrician GoTo 2.80 3.30 -1.18 180
+Person_Electrician GoTo -2.00 3.30 -1.18 180
+Person_Electrician GoTo 2.80 3.30 -1.18 0
+Person_Electrician GoTo 9.00 3.30 -1.18 0
+Person_Electrician Idle 999.0
+
+
+Person_TechStaff Idle 12.0
+Person_TechStaff GoTo 3.10 3.85 -1.18 180
+Person_TechStaff GoTo -2.00 3.85 -1.18 180
+Person_TechStaff GoTo 3.10 3.85 -1.18 0
+Person_TechStaff GoTo 9.00 3.85 -1.18 0
+Person_TechStaff Idle 999.0
+
+
+Person_RoboticsEngineer Idle 25.0
+Person_RoboticsEngineer GoTo 2.20 1.40 -1.18 180
+Person_RoboticsEngineer Idle 3.5
+Person_RoboticsEngineer GoTo 3.20 2.60 -1.18 0
+Person_RoboticsEngineer GoTo 9.00 2.60 -1.18 0
+Person_RoboticsEngineer Idle 999.0
+
+
+Person_WarehouseWorker Idle 42.0
+Person_WarehouseWorker GoTo 1.95 0.95 -1.18 180
+Person_WarehouseWorker Idle 3.5
+Person_WarehouseWorker GoTo 3.20 1.90 -1.18 0
+Person_WarehouseWorker GoTo 9.00 1.90 -1.18 0
+Person_WarehouseWorker Idle 999.0

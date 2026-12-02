@@ -1,0 +1,5 @@
+source scripts/setup_ros2_wsl.bash
+
+ros2 topic pub -r 10 -t 10 /ur10/safety_cmd std_msgs/msg/String "{data: 'ESTOP'}"
+ros2 topic pub -r 10 -t 10 /ur10/safety_cmd std_msgs/msg/String "{data: 'SLOWDOWN'}"
+ros2 topic pub -r 10 -t 10 /ur10/safety_cmd std_msgs/msg/String "{data: 'RESUME'}"
